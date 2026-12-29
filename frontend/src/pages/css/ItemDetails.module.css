@@ -217,6 +217,10 @@
           dd {
             color: #761B23;
 
+            .house_name {
+              color: #919DCA;
+            }
+
             &[data-description="true"] {
               color: #878787;
               font-style: italic;
@@ -262,3 +266,4 @@
     }
   }
 }
+

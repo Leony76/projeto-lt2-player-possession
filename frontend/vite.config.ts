@@ -16,4 +16,10 @@ export default defineConfig({
       "@backend"    : fileURLToPath(new URL("../backend"       , import.meta.url)),
     },
   },
+  server: {
+    host: '0.0.0.0',
+    watch: {
+      usePolling: true,
+    },
+  },
 })

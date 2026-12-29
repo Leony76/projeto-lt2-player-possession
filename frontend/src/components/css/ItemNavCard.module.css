@@ -50,6 +50,10 @@
       white-space: nowrap;    
       overflow: hidden;         
       text-overflow: ellipsis;  
+
+      .house_name {
+        color: #919DCA;
+      }
     }
   }
 

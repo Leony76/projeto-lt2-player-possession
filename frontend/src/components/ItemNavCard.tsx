@@ -16,6 +16,8 @@ type Props = Item & {
 
 const ItemNavCard = (props:Props): React.JSX.Element => {
 
+  const isItemFirstNameWordHouse = /^House\b/.test(props.name);
+
   const tagColorByCategory: Record<Exclude<ItemsCategory, '_'>, string> = {
     AXE           : styles.axe ,
     BALL          : styles.ball ,
@@ -58,7 +60,14 @@ const ItemNavCard = (props:Props): React.JSX.Element => {
       title='Name - See more details'
       >
         <h3 className={styles.name}>
-          { props.name }
+          {isItemFirstNameWordHouse ? (
+            <>
+              <span className={styles.house_name}>House</span>
+              {props.name.slice(5)}
+            </>
+          ) : (
+            props.name
+          )}
         </h3>
       </Link>
 

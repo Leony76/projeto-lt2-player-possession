@@ -108,6 +108,11 @@ const ItemDetails = (): React.JSX.Element => {
                   label === 'Average truckload price (1x1):'
                 ;
 
+                const itemName = String(detail);
+
+                const isItemFirstWordHouse =
+                  label === 'Name:' && /^\s*House\b/.test(itemName);
+
                 const stateCategoryClassName =
                   label === 'Category:'
                   ? `${tagColorByCategory[detail as Exclude<ItemsCategoryLabel, 'Category'>]} ${styles.category_state_tag}`
@@ -136,7 +141,15 @@ const ItemDetails = (): React.JSX.Element => {
                     data-units-user-has={label === 'Units you have:'}
                     className={ stateCategoryClassName }
                     >
-                      { detail }
+                      {isItemFirstWordHouse ? (
+                        <>
+                          {itemName.match(/^\s*/)?.[0]}
+                          <span className={styles.house_name}>House</span>
+                          {itemName.trimStart().slice(5)}
+                        </>
+                      ) : (
+                        detail
+                      )}
                     </dd>
                   </div>
                 )

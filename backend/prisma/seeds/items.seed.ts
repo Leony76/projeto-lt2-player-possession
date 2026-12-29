@@ -1198,12 +1198,90 @@ const items = [
     imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/1/19/THUMBAXEHaunted.png/revision/latest?cb=20261001083608",
   },
 
+  // --------------------------------------------------------------------------- //
+
+  {
+    name                     : "Fragile Gift of Antecipation",
+    category                 : ItemCategory.AXE,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 12021,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Careful... Careful..."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/8/8e/THUMBfragilegift.png/revision/latest?cb=20261214002009",
+  },
+  {
+    name                     : "Glass Axe (Boxed)",
+    category                 : ItemCategory.AXE,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 16661,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/6/6d/THUMBBOXglassaxe.png/revision/latest?cb=20261225090246",
+  },
+  {
+    name                     : "Glass Axe",
+    category                 : ItemCategory.AXE,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 16661,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/f/f3/THUMBglassaxe.png/revision/latest?cb=20261225090249",
+  },
+
   /******************************************************************************
    * ****************************************************************************
    * BALLS
    * ****************************************************************************
    * ****************************************************************************
    */
+
+  {
+    name                     : "Gift of Pearlescence",
+    category                 : ItemCategory.BALL,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 6328,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : "ooooh!",
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/3/3a/THUMBGIFTpearlescence.png/revision/latest?cb=20261204014151",
+  },
+  {
+    name                     : "Glass Ball (Boxed)",
+    category                 : ItemCategory.BALL,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 6328,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/e/e2/THUMBBOXglassball.png/revision/latest?cb=20261225090201",
+  },
+  {
+    name                     : "Glass Ball",
+    category                 : ItemCategory.BALL,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 6328,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/c/c4/THUMBglassball.png/revision/latest?cb=20261225090158",
+  },
+
+  // --------------------------------------------------------------------------- //
 
   {
     name                     : "Happy Red Gift of Fun",
@@ -1638,6 +1716,45 @@ const items = [
    * ****************************************************************************
    * ****************************************************************************
    */
+
+  {
+    name                     : "Gift of Obsessive Knowledge",
+    category                 : ItemCategory.BOOK,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 2000,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/6/6d/THUMBobsessiveknowledgegift.png/revision/latest?cb=20261222000108",
+  },
+  {
+    name                     : "House of Trees by Harvey D. Forester (Boxed)",
+    category                 : ItemCategory.BOOK,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 2000,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/6/62/THUMBBOXoddbook.png/revision/latest?cb=20261225090356",
+  },
+  {
+    name                     : "House of Trees by Harvey D. Forester",
+    category                 : ItemCategory.BOOK,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 2000,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"This is not for you."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/f/f9/THUMBoddbook.png/revision/latest?cb=20261225090359",
+  },
+
+  // --------------------------------------------------------------------------- //
 
   {
     name                     : "Gift of Tremendously Important Knowledge",
@@ -2294,6 +2411,60 @@ const items = [
    */
 
   {
+    name                     : "Blueberry Pie (Boxed)",
+    category                 : ItemCategory.FOOD,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 1001,
+    averageTruckloadPrice    : 2750000,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Its time to get blue (berry)"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/e/e5/THUMBBOXBlueberryPie.png/revision/latest?cb=20261126002201",
+  },
+  {
+    name                     : "Blueberry Pie",
+    category                 : ItemCategory.FOOD,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 1001,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Its time to get blue (berry)"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/d/df/THUMBBlueberryPie.png/revision/latest?cb=20261126000110",
+  },
+
+  // --------------------------------------------------------------------------- //
+
+  {
+    name                     : "Yellow Bone Turkey (Boxed)",
+    category                 : ItemCategory.FOOD,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 307,
+    averageTruckloadPrice    : 2750000,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Yellow bone marrow is made mostly of fat and contains stem cells that can become cartilage, fat, or bone cells."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/2/24/THUMByellowboneturkey.png/revision/latest?cb=20261126000235",
+  },
+  {
+    name                     : "Yellow Bone Turkey",
+    category                 : ItemCategory.FOOD,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 1001,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Yellow bone marrow is made mostly of fat and contains stem cells that can become cartilage, fat, or bone cells."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/5/57/THUMBBOXYellowTurkey.png/revision/latest?cb=20261126000101",
+  },
+
+  // --------------------------------------------------------------------------- //
+
+  {
     name                     : "Gift of Plump Appetites",
     category                 : ItemCategory.FOOD,
     state                    : ItemState.GIFT,
@@ -2944,6 +3115,84 @@ const items = [
    */
 
   {
+    name                     : "Gift of Victorious Overcomings",
+    category                 : ItemCategory.FINE_ART,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 4884,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"How curious..."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/a/aa/THUMBvictoriousgift.png/revision/latest?cb=20261220000051",
+  },
+  {
+    name                     : "Puzzling Painting (Boxed)",
+    category                 : ItemCategory.FINE_ART,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 4884,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/7/7b/THUMBBOXpuzzlingpainting.png/revision/latest?cb=20261225090339",
+  },
+  {
+    name                     : "Puzzling Painting",
+    category                 : ItemCategory.FINE_ART,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 4884,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"its glorbing time"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/f/f7/THUMBpuzzlingpainting.png/revision/latest?cb=20261225090343",
+  },
+
+  // --------------------------------------------------------------------------- //
+
+  {
+    name                     : "Green Gift of Infinite Ideas",
+    category                 : ItemCategory.FINE_ART,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 10005,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"This gift is worth brainstorming about."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/e/ea/THUMBGIFTinfiniteideas.png/revision/latest?cb=20261207000025",
+  },
+  {
+    name                     : "Strange Statue (Boxed)",
+    category                 : ItemCategory.FINE_ART,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 10005,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/5/5c/THUMBBOXstrangestatue.png/revision/latest?cb=20261225090214",
+  },
+  {
+    name                     : "Strange Statue",
+    category                 : ItemCategory.FINE_ART,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 10005,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Might need a green needle session to figure this one out."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/8/80/THUMBstrangestatue.png/revision/latest?cb=20261225090212",
+  },
+
+  // --------------------------------------------------------------------------- //
+
+  {
     name                     : "Title Unknown (Boxed)",
     category                 : ItemCategory.FINE_ART,
     state                    : ItemState.BOXED,
@@ -3463,6 +3712,45 @@ const items = [
    * ****************************************************************************
    * ****************************************************************************
    */
+
+  {
+    name                     : "Pentagonal Present of Perfect Precision",
+    category                 : ItemCategory.GAME,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 555,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Push your luck with this gift?"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/a/ae/THUMBpentagongift.png/revision/latest?cb=20261216000038",
+  },
+  {
+    name                     : "12 Sided Die (Boxed)",
+    category                 : ItemCategory.GAME,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : 25000,
+    originalPrice            : 555,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/c/cb/THUMBBOXd12.png/revision/latest?cb=20261225090302 ",
+  },
+  {
+    name                     : "12 Sided Die",
+    category                 : ItemCategory.GAME,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 555,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"🎲🎲🎲🎲🎲"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/4/45/THUMBd12.png/revision/latest?cb=20261225090304",
+  },
+
+  // --------------------------------------------------------------------------- //
 
   {
     name                     : "Tall Gift of Stripes",
@@ -5125,6 +5413,45 @@ const items = [
    */
 
   {
+    name                     : "Wobbly Gift of Wow and Wonder",
+    category                 : ItemCategory.WOBBLE_BOBBLE,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 702,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `" : > O"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/b/bc/THUMBWobblyWowGift.png/revision/latest?cb=20261210003021",
+  },
+  {
+    name                     : "Wooble Wobble (Boxed)",
+    category                 : ItemCategory.WOBBLE_BOBBLE,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : 15000,
+    originalPrice            : 702,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/c/cd/THUMBBOXwooblewobble.png/revision/latest?cb=20261225090231",
+  },
+  {
+    name                     : "Wobblebobble",
+    category                 : ItemCategory.WOBBLE_BOBBLE,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 702,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"W O O"`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/f/f9/THUMBwooblewobble.png/revision/latest?cb=20261225090229",
+  },
+
+  // --------------------------------------------------------------------------- //
+
+  {
     name                     : "Wobbly Gift of Uncertainty",
     category                 : ItemCategory.WOBBLE_BOBBLE,
     state                    : ItemState.GIFT,
@@ -5572,6 +5899,45 @@ const items = [
    * ****************************************************************************
    * ****************************************************************************
    */
+
+  {
+    name                     : "Dangerous Gift",
+    category                 : ItemCategory.VEHICLE,
+    state                    : ItemState.GIFT,
+    averageMarketPrice       : null,
+    originalPrice            : 77077,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"Be careful with this one..."`,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/f/ff/THUMBGIFTdangerous.png/revision/latest?cb=20261219003609",
+  },
+  {
+    name                     : "Bicycle (Boxed)",
+    category                 : ItemCategory.VEHICLE,
+    state                    : ItemState.BOXED,
+    averageMarketPrice       : null,
+    originalPrice            : 77077,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : null,
+    imageURL                 : "https://static.wikia.nocookie.net/lumber-tycoon-2/images/e/ef/THUMBBOXbicycle.png/revision/latest?cb=20261225090319",
+  },
+  {
+    name                     : "Pink bicycle",
+    category                 : ItemCategory.VEHICLE,
+    state                    : ItemState.LOOSE,
+    averageMarketPrice       : null,
+    originalPrice            : 77077,
+    averageTruckloadPrice    : null,
+    averageTruckloadPrice1x1 : null,
+    releaseYear              : 2026,
+    description              : `"This fixie gear will have you grinning ear to ear"`,
+    imageURL                 : "https://res.cloudinary.com/dnw6pr1jn/image/upload/v1798554054/8a928513-5bd0-4c8c-8d3b-f30b94dddb2e.png",
+  },
+
+  // --------------------------------------------------------------------------- //
 
   {
     name                     : "Jingly Gift of Jingles",
