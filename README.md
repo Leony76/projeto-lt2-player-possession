@@ -498,3 +498,9 @@ The frontend production files are generated in its `dist` directory, while the b
 - If you modify dependencies, remember to update the corresponding package lockfiles.
 
 Enjoy using Lumber Tycoon 2 Player's Possession! 🪓
+
+## 👨‍💻 Author
+
+**Leony Leandro Barros**
+
+Project developed for the purpose of study and practice in full-stack web development.
