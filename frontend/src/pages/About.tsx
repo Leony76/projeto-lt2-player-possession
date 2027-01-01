@@ -24,11 +24,15 @@ const About = (): React.JSX.Element => {
 
       <section>
         <p>
-          Welcome to Lumber Tycoon 2 Player's Possession, a platform created to help Lumber Tycoon 2 players organize, manage, and audit their in-game item collections. Whether you own rare limited items or conventional items, this system allows you to keep track of your possessions, monitor their quantities and market values, and explore the collections of other registered players.
+          Welcome to Lumber Tycoon 2 Player's Possession, an independent platform created to help players of Lumber Tycoon 2, a building, exploration, and resource-management game available on Roblox, organize, manage, and audit their in-game item collections.
         </p>
 
         <p>
-          Our goal is to provide a convenient and organized way for players to document their inventories, keep track of their collections, and have a better understanding of the items they own and their potential value within the Lumber Tycoon 2 community.
+          Whether you own rare limited items or more common items, this platform allows you to keep track of your possessions, monitor their quantities and estimated market values, and explore the documented collections of other registered players.
+        </p>
+
+        <p>
+          Our goal is to provide a convenient and organized way for the Lumber Tycoon 2 community to document their inventories, keep track of their collections, and gain a better understanding of the items they own and their potential value within the game's player community.
         </p>
       </section>
 
@@ -216,19 +220,23 @@ const About = (): React.JSX.Element => {
         </div>
 
         <p>
-          Lumber Tycoon Player's Possession was created to bring more organization and transparency to the Lumber Tycoon 2 collecting community.
+          Lumber Tycoon 2 Player's Possession was created to bring more organization and transparency to the collecting community surrounding Lumber Tycoon 2 on Roblox.
         </p>
 
         <p>
-          In a game where players can own a wide variety of items, including rare limited collectibles and conventional items, keeping track of everything can become difficult. This platform aims to make that process easier by providing a centralized inventory system where players can register their possessions, record quantities, consult item information, and explore other players' documented collections.
+          In a game where players can acquire and own a wide variety of items, including rare limited collectibles and more common items, keeping track of everything can become difficult. This platform aims to make that process easier by providing a centralized inventory management system where players can register their possessions, record quantities, consult item information, and explore the documented collections of other players.        
         </p>
 
         <p>
-          It is important to remember that Lumber Tycoon 2 Player's Possession is an independent inventory and collection management platform. The information displayed depends on what each player registers and maintains in the system. Item prices, including average market prices, are references for collection auditing and should not be interpreted as guaranteed trading values or official prices established by the game.
+          It is important to remember that Lumber Tycoon 2 Player's Possession is an independent inventory and collection management platform. It is not affiliated with, endorsed by, or officially associated with Roblox Corporation or the creators of Lumber Tycoon 2.
         </p>
 
         <p>
-          Our mission is simple: help Lumber Tycoon 2 players organize their collections, keep track of their possessions, discover other collectors, and make their inventory information easier to access and understand.
+          The information displayed on this platform depends on what each player registers and maintains in the system. Item prices, including average market prices, are provided as references for collection auditing and should not be interpreted as guaranteed trading values or official prices established by the game or its developers.
+        </p>
+
+        <p>
+          Our mission is simple: to help Lumber Tycoon 2 players organize their collections, keep track of their possessions, discover other collectors, and make their inventory information easier to access and understand.
         </p>
 
         <p>
